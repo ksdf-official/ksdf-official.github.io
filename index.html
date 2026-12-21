@@ -17,6 +17,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .affiliated-section { background: #f5f7fa; }
+    .affiliated-list { max-width: 920px; margin: 42px auto 0; border-top: 1px solid #d7dee8; }
+    .affiliated-item { display: grid; grid-template-columns: 120px minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 24px; padding: 25px 8px; border-bottom: 1px solid #d7dee8; }
+    .affiliated-prefecture { color: #64748b; font-size: 12px; letter-spacing: .08em; }
+    .affiliated-university { color: #24344b; font-size: 15px; font-weight: 700; }
+    .affiliated-circle { color: #101b2d; font-size: 20px; font-weight: 700; letter-spacing: .02em; }
+    .affiliated-note { margin: 26px 0 0; color: #64748b; text-align: center; font-size: 12px; }
+    @media (max-width: 640px) {
+      .affiliated-list { margin-top: 28px; }
+      .affiliated-item { grid-template-columns: 1fr auto; gap: 7px 12px; padding: 20px 4px; }
+      .affiliated-prefecture { grid-column: 1 / -1; }
+      .affiliated-university { font-size: 13px; }
+      .affiliated-circle { font-size: 17px; text-align: right; }
+    }
+  </style>
+
 </head>
 <body>
 <header class="site-header">
@@ -26,7 +44,7 @@
   </a>
   <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">☰</button>
   <nav class="nav">
-    <a href="#about">ABOUT</a><a href="#activities">ACTIVITY</a><a href="#schedule">SCHEDULE</a><a href="#join">JOIN US</a>
+    <a href="#about">ABOUT</a><a href="#affiliates">AFFILIATES</a><a href="#activities">ACTIVITY</a><a href="#schedule">SCHEDULE</a><a href="#join">JOIN US</a>
     <a href="#" data-social="instagram" target="_blank" rel="noopener">INSTAGRAM ↗</a>
     <a href="#" data-social="x" target="_blank" rel="noopener">X ↗</a>
   </nav>
@@ -58,8 +76,18 @@
     </div>
   </section>
 
+  <section class="affiliated-section section" id="affiliates">
+    <div class="section-kicker">02 — AFFILIATED UNIVERSITIES</div>
+    <div class="section-heading"><div><p class="overline">OUR COMMUNITY</p><h2>加盟大学・加盟サークル</h2></div><p>関西各地の学生ダーツサークルと連携し、<br>大学の垣根を越えたつながりを広げています。</p></div>
+    <div class="affiliated-list">
+      <article class="affiliated-item"><div class="affiliated-prefecture">大阪府</div><div class="affiliated-university">桃山学院大学</div><div class="affiliated-circle">BD Bull</div></article>
+      <article class="affiliated-item"><div class="affiliated-prefecture">京都府</div><div class="affiliated-university">龍谷大学</div><div class="affiliated-circle">かんばやし會</div></article>
+    </div>
+    <p class="affiliated-note">加盟大学・サークルは随時募集しています。</p>
+  </section>
+
   <section class="dark-section section" id="activities">
-    <div class="section-kicker">02 — ACTIVITIES</div>
+    <div class="section-kicker">03 — ACTIVITIES</div>
     <div class="section-heading"><div><p class="overline">WHAT WE DO</p><h2>活動内容</h2></div><p>ダーツをきっかけに、<br>競技と交流の両方を楽しめる活動を企画しています。</p></div>
     <div class="activity-list">
       <article class="activity"><div class="activity-no">01</div><div><h3>学生交流戦・大会</h3><p>学生同士が日頃の練習の成果を発揮できる対戦イベントを開催。シングルス・ダブルスなどを通じて、切磋琢磨できる機会をつくります。</p></div><span class="activity-arrow">↗</span></article>
@@ -69,7 +97,7 @@
   </section>
 
   <section class="section schedule-section" id="schedule">
-    <div class="section-kicker">03 — SCHEDULE</div>
+    <div class="section-kicker">04 — SCHEDULE</div>
     <div class="section-heading"><div><p class="overline">OUR RHYTHM</p><h2>年間活動の目安</h2></div><p>定期的な大会と交流イベントを通じて、<br>継続的につながれる場を目指します。</p></div>
     <div class="schedule-summary">
       <article><span class="schedule-label">OFFICIAL TOURNAMENT</span><strong>年4回</strong><h3>公式大会</h3><p>2月・5月・8月・11月に開催。シングルス・ダブルス、大学対抗戦を実施します。</p></article>
@@ -91,7 +119,7 @@
   </section>
 
   <section class="join-section section" id="join">
-    <div class="join-pattern"></div><div class="section-kicker">04 — JOIN KSDF</div>
+    <div class="join-pattern"></div><div class="section-kicker">05 — JOIN KSDF</div>
     <div class="join-content"><p class="overline">YOUR NEXT CONNECTION STARTS HERE</p><h2>一緒に、関西の<br>学生ダーツシーンを。</h2><p>ダーツ経験・実力・学年は問いません。<br>個人での参加、大学サークル単位での連携、運営メンバーへの参加など、<br>さまざまな形で歓迎します。</p><div class="join-actions"><a class="button button-light" href="https://www.instagram.com/ksdf.official/" target="_blank" rel="noopener">Instagramを見る ↗</a><a class="button button-outline" href="https://ig.me/m/ksdf.official" target="_blank" rel="noopener">Instagram DMでお問い合わせ</a></div></div>
   </section>
 </main>
