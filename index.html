@@ -20,16 +20,18 @@
 
   <style>
     .affiliated-section { background: #f5f7fa; }
-    .affiliated-list { max-width: 920px; margin: 42px auto 0; border-top: 1px solid #d7dee8; }
-    .affiliated-item { display: grid; grid-template-columns: 120px minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 24px; padding: 25px 8px; border-bottom: 1px solid #d7dee8; }
-    .affiliated-prefecture { color: #64748b; font-size: 12px; letter-spacing: .08em; }
+    .affiliated-list { max-width: 920px; margin: 42px auto 0; }
+    .affiliated-prefecture-group { margin-top: 30px; }
+    .affiliated-prefecture-group:first-child { margin-top: 0; }
+    .affiliated-prefecture-title { margin: 0; padding: 0 0 12px; color: #64748b; font-size: 13px; font-weight: 700; letter-spacing: .12em; border-bottom: 1px solid #cbd5e1; }
+    .affiliated-item { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 24px; padding: 21px 8px; border-bottom: 1px solid #d7dee8; }
     .affiliated-university { color: #24344b; font-size: 15px; font-weight: 700; }
     .affiliated-circle { color: #101b2d; font-size: 20px; font-weight: 700; letter-spacing: .02em; }
     .affiliated-note { margin: 26px 0 0; color: #64748b; text-align: center; font-size: 12px; }
     @media (max-width: 640px) {
       .affiliated-list { margin-top: 28px; }
-      .affiliated-item { grid-template-columns: 1fr auto; gap: 7px 12px; padding: 20px 4px; }
-      .affiliated-prefecture { grid-column: 1 / -1; }
+      .affiliated-prefecture-group { margin-top: 25px; }
+      .affiliated-item { grid-template-columns: 1fr auto; gap: 7px 12px; padding: 18px 4px; }
       .affiliated-university { font-size: 13px; }
       .affiliated-circle { font-size: 17px; text-align: right; }
     }
@@ -80,10 +82,19 @@
     <div class="section-kicker">02 — AFFILIATED UNIVERSITIES</div>
     <div class="section-heading"><div><p class="overline">OUR COMMUNITY</p><h2>加盟大学・加盟サークル</h2></div><p>関西各地の学生ダーツサークルと連携し、<br>大学の垣根を越えたつながりを広げています。</p></div>
     <div class="affiliated-list">
-      <article class="affiliated-item"><div class="affiliated-prefecture">大阪府</div><div class="affiliated-university">桃山学院大学</div><div class="affiliated-circle">BD Bull</div></article>
-      <article class="affiliated-item"><div class="affiliated-prefecture">京都府</div><div class="affiliated-university">龍谷大学</div><div class="affiliated-circle">かんばやし會</div></article>
-      <article class="affiliated-item"><div class="affiliated-prefecture">兵庫県</div><div class="affiliated-university">甲南大学</div><div class="affiliated-circle">Vull's</div></article>
-      <article class="affiliated-item"><div class="affiliated-prefecture">京都府</div><div class="affiliated-university">京都産業大学</div><div class="affiliated-circle">Holy Arrows</div></article>
+      <div class="affiliated-prefecture-group">
+        <h3 class="affiliated-prefecture-title">大阪府</h3>
+        <article class="affiliated-item"><div class="affiliated-university">桃山学院大学</div><div class="affiliated-circle">BD Bull</div></article>
+      </div>
+      <div class="affiliated-prefecture-group">
+        <h3 class="affiliated-prefecture-title">京都府</h3>
+        <article class="affiliated-item"><div class="affiliated-university">龍谷大学</div><div class="affiliated-circle">かんばやし會</div></article>
+        <article class="affiliated-item"><div class="affiliated-university">京都産業大学</div><div class="affiliated-circle">Holy Arrows</div></article>
+      </div>
+      <div class="affiliated-prefecture-group">
+        <h3 class="affiliated-prefecture-title">兵庫県</h3>
+        <article class="affiliated-item"><div class="affiliated-university">甲南大学</div><div class="affiliated-circle">Vull's</div></article>
+      </div>
     </div>
     <p class="affiliated-note">加盟大学・サークルは随時募集しています。<br>※敬称略・順不同</p>
   </section>
