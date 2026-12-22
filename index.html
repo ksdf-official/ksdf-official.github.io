@@ -153,30 +153,49 @@
     <div class="section-heading"><div><p class="overline">WHERE WE ARE</p><h2>加盟大学マップ</h2></div><p>関西各地に広がる加盟大学・サークルの<br>活動拠点を地図で確認できます。</p></div>
     <div class="member-map-wrap">
       <div class="illustrated-map" role="img" aria-label="関西地方のイラストマップ。京都の龍谷大学、神戸の甲南大学と神戸学院大学、大阪の桃山学院大学の4拠点を表示。">
-        <svg viewBox="0 0 1000 610" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <svg viewBox="0 0 1000 680" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <defs>
-            <pattern id="mapDots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#c9d8d9" opacity=".65"/></pattern>
-            <linearGradient id="mapSea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5eff2"/><stop offset="1" stop-color="#dce9ed"/></linearGradient>
+            <pattern id="mapDots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#b9cbd0" opacity=".55"/></pattern>
+            <linearGradient id="mapSea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5f0f3"/><stop offset="1" stop-color="#d8e8ed"/></linearGradient>
+            <filter id="pinShadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#172b45" flood-opacity=".2"/></filter>
           </defs>
-          <rect width="1000" height="610" fill="url(#mapSea)"/>
-          <rect width="1000" height="610" fill="url(#mapDots)"/>
-          <path class="map-land" d="M110 78 L220 48 305 76 365 58 430 92 490 80 555 115 625 94 705 128 780 118 865 164 900 225 868 270 890 318 850 360 818 415 760 450 700 445 650 480 585 465 530 500 465 485 420 525 355 510 315 475 255 480 220 440 170 410 135 350 98 318 120 265 88 215 Z"/>
-          <path d="M140 105 C250 155 275 215 345 250 S490 320 560 300 S700 230 820 255" fill="none" stroke="#e8e3d4" stroke-width="12" stroke-linecap="round"/>
-          <path d="M185 350 C300 320 360 360 445 375 S610 410 760 360" fill="none" stroke="#e8e3d4" stroke-width="9" stroke-linecap="round"/>
-          <path class="map-route" d="M355 150 C410 205 465 255 520 300 S620 365 700 400"/>
-          <path class="map-route" d="M520 300 C475 345 430 390 390 445"/>
-          <text x="90" y="560" class="map-water-label">OSAKA BAY</text>
-          <text x="770" y="535" class="map-water-label">PACIFIC OCEAN</text>
-          <text x="310" y="115" class="map-city-label">KYOTO</text>
-          <text x="600" y="245" class="map-city-label">OSAKA</text>
-          <text x="185" y="300" class="map-city-label">KOBE</text>
-          <text x="690" y="455" class="map-city-label">WAKAYAMA</text>
-          <text x="455" y="555" class="map-small-label">KANSAI AREA / JAPAN</text>
-          <g class="map-pin" transform="translate(355 165)"><circle class="pin-halo" r="22"/><circle class="pin-core" r="11"/><text x="30" y="-8">01 龍谷大学</text></g>
-          <g class="map-pin" transform="translate(260 315)"><circle class="pin-halo" r="22"/><circle class="pin-core" r="11"/><text x="-12" y="-32" text-anchor="middle">02 甲南大学</text></g>
-          <g class="map-pin" transform="translate(330 370)"><circle class="pin-halo" r="22"/><circle class="pin-core" r="11"/><text x="-4" y="42" text-anchor="middle">03 神戸学院大学</text></g>
-          <g class="map-pin" transform="translate(575 405)"><circle class="pin-halo" r="22"/><circle class="pin-core" r="11"/><text x="30" y="-5">04 桃山学院大学</text></g>
-          <g transform="translate(820 65)"><rect width="130" height="42" rx="21" fill="#172b45"/><text x="65" y="27" text-anchor="middle" fill="#fff" font-family="Oswald,sans-serif" font-size="15" letter-spacing="2">KSDF MAP</text></g>
+          <rect width="1000" height="680" fill="url(#mapSea)"/>
+          <rect width="1000" height="680" fill="url(#mapDots)"/>
+          <!-- Simplified but geographically arranged Kansai prefectures -->
+          <g stroke="#c4d0ca" stroke-width="4" stroke-linejoin="round">
+            <!-- Hyogo: western coastline and Awaji side -->
+            <path d="M105 205 L165 150 250 158 315 190 360 250 350 305 380 345 350 395 300 425 250 405 220 370 175 365 145 330 112 300 85 250 Z" fill="#f7f5ec"/>
+            <path d="M185 435 L225 420 250 445 240 485 210 500 180 475 Z" fill="#f7f5ec"/>
+            <!-- Kyoto -->
+            <path d="M360 95 L430 75 500 100 545 145 555 205 525 255 490 290 440 285 405 255 365 230 340 175 Z" fill="#f4f2e8"/>
+            <!-- Shiga -->
+            <path d="M555 115 L630 95 700 130 725 190 705 255 665 300 610 285 570 245 545 195 Z" fill="#f7f5ec"/>
+            <!-- Osaka -->
+            <path d="M355 300 L410 280 470 295 495 345 485 405 450 440 395 430 360 395 340 350 Z" fill="#e9eef3"/>
+            <!-- Nara -->
+            <path d="M495 305 L555 285 610 315 630 375 610 440 570 490 520 475 490 430 485 380 Z" fill="#f7f5ec"/>
+            <!-- Wakayama -->
+            <path d="M350 440 L395 425 450 445 485 490 470 555 425 610 370 585 330 535 315 485 Z" fill="#f7f5ec"/>
+            <!-- Mie edge -->
+            <path d="M630 300 L700 280 770 315 800 375 780 445 735 485 680 470 630 440 625 375 Z" fill="#f7f5ec"/>
+          </g>
+          <!-- Lake Biwa -->
+          <path d="M632 145 C650 165 650 190 640 215 C632 235 642 255 630 270 C614 255 612 230 620 210 C626 190 615 165 632 145 Z" fill="#b8d9e5" stroke="#91bdcf" stroke-width="3"/>
+          <path d="M125 265 C205 275 265 300 345 340 S450 365 530 360" fill="none" stroke="#d6d2c5" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+          <path d="M380 165 C425 205 450 250 455 300 S455 380 430 430" fill="none" stroke="#d6d2c5" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+          <g fill="#71899a" font-family="'Noto Sans JP',sans-serif" font-size="17" font-weight="700" letter-spacing="2">
+            <text x="175" y="245">兵庫</text><text x="420" y="155">京都</text><text x="670" y="185">滋賀</text>
+            <text x="390" y="355">大阪</text><text x="545" y="390">奈良</text><text x="385" y="535">和歌山</text><text x="710" y="385">三重</text>
+          </g>
+          <g fill="#8aa3af" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="600" letter-spacing="2">
+            <text x="55" y="625">播磨灘</text><text x="790" y="585">太平洋</text><text x="645" y="90">琵琶湖</text>
+          </g>
+          <g class="map-pin" transform="translate(470 218)" filter="url(#pinShadow)"><circle class="pin-halo" r="24"/><circle class="pin-core" r="12"/><text x="30" y="-10">01 龍谷大学</text></g>
+          <g class="map-pin" transform="translate(285 330)" filter="url(#pinShadow)"><circle class="pin-halo" r="24"/><circle class="pin-core" r="12"/><text x="-10" y="-32" text-anchor="middle">02 甲南大学</text></g>
+          <g class="map-pin" transform="translate(325 390)" filter="url(#pinShadow)"><circle class="pin-halo" r="24"/><circle class="pin-core" r="12"/><text x="-10" y="44" text-anchor="middle">03 神戸学院大学</text></g>
+          <g class="map-pin" transform="translate(425 385)" filter="url(#pinShadow)"><circle class="pin-halo" r="24"/><circle class="pin-core" r="12"/><text x="28" y="32">04 桃山学院大学</text></g>
+          <g transform="translate(810 48)"><rect width="135" height="44" rx="22" fill="#172b45"/><text x="67.5" y="28" text-anchor="middle" fill="#fff" font-family="Oswald,sans-serif" font-size="15" letter-spacing="2">KSDF MAP</text></g>
+          <text x="500" y="650" text-anchor="middle" fill="#8ba0ac" font-family="Oswald,sans-serif" font-size="14" letter-spacing="3">KANSAI STUDENT DARTS FEDERATION</text>
         </svg>
       </div>
       <div class="map-legend">
@@ -185,7 +204,7 @@
         <div class="map-campus"><b class="map-campus-number">03</b><div><strong>神戸学院大学｜One Throw</strong><span>兵庫県・ポートアイランド第1キャンパス</span></div></div>
         <div class="map-campus"><b class="map-campus-number">04</b><div><strong>桃山学院大学｜BD Bull</strong><span>大阪府・あべのキャンパス（あべのBDL）</span></div></div>
       </div>
-      <p class="map-caption">※イラストは関西エリアの位置関係を示した模式図です。桃山学院大学はあべのBDL、神戸学院大学はポートアイランド第1キャンパス、龍谷大学・甲南大学は代表キャンパスを掲載しています。</p>
+      <p class="map-caption">※地形・県境は見やすさを優先したイラスト表現です。桃山学院大学はあべのBDL、神戸学院大学はポートアイランド第1キャンパス、龍谷大学・甲南大学は代表キャンパスを掲載しています。</p>
     </div>
   </section>
 
