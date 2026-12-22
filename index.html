@@ -54,6 +54,80 @@
     .map-popup { color: #17263b; line-height: 1.7; }
     .map-popup strong { display: block; font-size: 14px; }
     .map-popup span { color: #64748b; font-size: 12px; }
+
+    /* 年間活動スケジュール：月ごとの内容をカードで整理 */
+    .annual-schedule {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 1000px;
+      margin: 38px auto 0;
+    }
+    .annual-schedule article {
+      display: grid;
+      grid-template-columns: 76px minmax(0, 1fr);
+      align-items: start;
+      gap: 16px;
+      min-width: 0;
+      padding: 22px 24px;
+      background: #fff;
+      border: 1px solid #e1e7ef;
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(16, 27, 45, .04);
+    }
+    .annual-schedule article > span {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 58px;
+      padding: 8px 5px;
+      background: #edf2f8;
+      color: #304968;
+      border-radius: 5px;
+      font: 700 17px 'Oswald', sans-serif;
+      letter-spacing: .06em;
+    }
+    .annual-schedule article > div { min-width: 0; }
+    .annual-schedule article strong {
+      display: block;
+      margin: 0 0 5px;
+      color: #718096;
+      font-size: 11px;
+      letter-spacing: .08em;
+    }
+    .annual-schedule article h3 {
+      margin: 0;
+      color: #17263b;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .annual-schedule article h3 small {
+      display: block;
+      margin-top: 3px;
+      color: #64748b;
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .annual-schedule article p {
+      margin: 7px 0 0;
+      color: #64748b;
+      font-size: 12px;
+      line-height: 1.7;
+    }
+    .annual-schedule article.tournament {
+      border-color: #c8d5e5;
+      border-left: 4px solid #365a83;
+    }
+    .annual-schedule article.tournament > span {
+      background: #e5edf6;
+      color: #1d3b5e;
+    }
+    @media (max-width: 640px) {
+      .annual-schedule { grid-template-columns: 1fr; gap: 10px; margin-top: 26px; }
+      .annual-schedule article { grid-template-columns: 62px minmax(0, 1fr); gap: 13px; padding: 17px 16px; }
+      .annual-schedule article > span { min-height: 52px; font-size: 15px; }
+      .annual-schedule article h3 { font-size: 15px; }
+    }
     @media (max-width: 640px) {
       .news-item { grid-template-columns: 1fr; gap: 8px; padding: 20px 4px; }
       .news-title { font-size: 15px; }
